@@ -121,12 +121,12 @@ Single-header C files with clause-less licenses are highlighted.
 *3d*      |[Seamoptimizer](https://github.com/ands/seamoptimizer)                                                              **(1   C, PD)**          |**Modify lightmap data to hide seams**
 *3d*      |[Simple OpenGL Loader](https://github.com/tsherif/simple-opengl-loader)                                               (1   C, MIT)           |Extensible, cross-platform OpenGL loader
 *3d*      |[Small3dlib](https://gitlab.com/drummyfish/small3dlib)                                                              **(1   C, CC0)**         |**Fast and portable software renderer**
-*3d*      |[ZLight](https://github.com/nichitaciuprin/ZLight)                                                                    (1   C, ZLIB)          |Software rendering with depth, light and shadow
 *3d*      |[Stb_voxel_render](https://github.com/nothings/stb/blob/master/stb_voxel_render.h)                                  **(1   C, PD)**          |**Minecraft-esque voxel rendering "engine" with many more features**
 *3d*      |[Swarmz](https://github.com/Cultrarius/Swarmz)                                                                        (1 C++, PD)            |Swarming/flocking algorithm
 *3d*      |[Tinygizmo](https://github.com/ddiakopoulos/tinygizmo)                                                                (2 C++, PD)            |Gizmo objects for interactively editing 3d transformations
 *3d*      |[Vertex Cache Optimizer](https://github.com/Sigkill79/sts)                                                          **(1   C, PD)**          |**Vertex cache optimization of meshes**
 *3d*      |[Vulkan Memory Allocator](https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator)                          (1   C, MIT)           |Memory allocator for Vulkan
+*3d*      |[ZLight](https://github.com/nichitaciuprin/ZLight)                                                                    (1   C, ZLIB)          |Software rendering with depth, light and shadow
 *ai*      |[Genann](https://github.com/codeplea/genann)                                                                          (2   C, ZLIB)          |Simple neural networks (ANN)
 *ai*      |[KANN](https://github.com/attractivechaos/kann)                                                                       (2   C, MIT)           |Automatic differentiation   (2 files)
 *app*     |[RGFW](https://github.com/ColleagueRiley/RGFW)                                                                        (1   C, ZLIB)          |A multi-platform single-header user-friendly GUI framework as an alternative to GLFW
@@ -151,11 +151,11 @@ Single-header C files with clause-less licenses are highlighted.
 *audio*   |[Minimp3](https://github.com/lieff/minimp3)                                                                         **(1   C, CC0)**         |**Minimalistic MP3 decoder with sse/neon support**
 *audio*   |[MojoAL](https://github.com/icculus/mojoAL)                                                                           (1   C, ZLIB)          |Full OpenAL 1.1 implementation
 *audio*   |[Nanoalsa](https://gitlab.com/bztsrc/nanoalsa)                                                                        (1   C, MIT)           |Tiny PCM playback under Linux
+*audio*   |[Organya.h](https://github.com/Strultz/organya.h)                                                                   **(1   C, BSD0)**        |**Organya/OrgMaker music renderer**
 *audio*   |[Pocketmod](https://github.com/rombankzero/pocketmod)                                                                 (1   C, MIT)           |ProTracker MOD file renderer
 *audio*   |[Stb_hexwave](https://github.com/nothings/stb/blob/master/stb_hexwave.h)                                            **(1   C, PD)**          |**Audio waveform synthesizer**
 *audio*   |[Stb_vorbis](https://github.com/nothings/stb/blob/master/stb_vorbis.c)                                              **(1   C, PD)**          |**Decode ogg vorbis files from file/memory to float/16-bit signed output**
 *audio*   |[Tflac](https://github.com/jprjr/tflac)                                                                             **(1   C, BSD0)**        |**Freestanding FLAC encoding library in C89**
-*audio*   |[Organya.h](https://github.com/Strultz/organya.h)                                                                   **(1   C, BSD0)**        |**Organya/OrgMaker music renderer**
 *audio*   |[TinySoundFont](https://github.com/schellingb/TinySoundFont)                                                          (1   C, MIT)           |SoundFont2 loader & synthesizer
 *bench*   |[Picobench](https://github.com/iboB/picobench)                                                                        (1 C++, MIT)           |Microbenchmarking
 *bench*   |[Ubench.h](https://github.com/sheredom/ubench.h)                                                                    **(1   C, PD)**          |**Microbenchmarking**
@@ -212,6 +212,7 @@ Single-header C files with clause-less licenses are highlighted.
 *file*    |[Miniphysfs](https://github.com/edubart/miniphysfs)                                                                   (1   C, ZLIB)          |Single-file port of PhysFS, a fs/zip abstraction
 *file*    |[Tfile](https://github.com/rec/tfile)                                                                                 (1 C++, MIT)           |FILE* wrapper does read-write-append-seek-close (Win/Mac/Unix)
 *file*    |[TinyDir](https://github.com/cxong/tinydir)                                                                           (1   C, BSD)           |Cross-platform directory reading (Win/POSIX/MinGW)
+*file*    |[VeloxFS](https://github.com/Partakithware/VeloxFS)                                                                 **(1   C, PD)**          |Single-header C99 filesystem for embedded, game assets, or persistent binary storage
 *file*    |[Whereami](https://github.com/gpakosz/whereami)                                                                       (2   C, WTFPL2)        |Get path/filename of executable or module
 *font*    |[Blit-fonts](https://github.com/azmr/blit-fonts)                                                                      (1   C, ISC)           |Bitmap font blitters
 *font*    |[Ssfn.h](https://gitlab.com/bztsrc/scalable-font)                                                                     (1   C, MIT)           |Scalable/bitmap/pixmap font renderer
@@ -229,6 +230,7 @@ Single-header C files with clause-less licenses are highlighted.
 *hash*    |[XxHash](https://github.com/Cyan4973/xxHash)                                                                          (2   C, BSD)           |Fast hash function
 *image*   |[Bitmap](https://github.com/ArashPartow/bitmap)                                                                       (1 C++, MIT)           |Bitmap decoder and utilities
 *image*   |[Cro_mipmap.h](https://github.com/thebeast33/cro_lib)                                                               **(1   C, PD)**          |**Average, min, max mipmap generators**
+*image*   |[FlatCV](https://github.com/ad-si/FlatCV)                                                                             (2   C, ISC)           |Image processing and computer vision library
 *image*   |[Framepacker](https://github.com/paladin-t/framepacker)                                                               (1 C++, MIT)           |Texture bin packing algorithm
 *image*   |[Jo_sift](https://www.jonolick.com/home/scale-invariant-feature-transform-sift-single-file-library)                 **(1   C, PD)**          |**Image feature detection and matching**
 *image*   |[Stb_image](https://github.com/nothings/stb/blob/master/stb_image.h)                                                **(1   C, PD)**          |**Image loading/decoding from file/memory: JPG, PNG, TGA, BMP, PSD, GIF, HDR, PIC**
@@ -271,13 +273,17 @@ Single-header C files with clause-less licenses are highlighted.
 *json*    |[Parson](https://github.com/kgabis/parson)                                                                            (2   C, MIT)           |JSON parser and serializer
 *json*    |[PicoJSON](https://github.com/kazuho/picojson)                                                                        (1 C++, BSD)           |JSON parse/serializer
 *json*    |[Sjson](https://github.com/septag/sjson)                                                                              (1   C, BSD2)          |JSON encode/decoder
+*log*     |[log.c](https://github.com/rxi/log.c)                                                                                 (2   C, MIT)           |Extremely small (~150 LoC) logging library
+*log*     |[Microlog](https://github.com/an-dr/microlog)                                                                         (2   C, MIT)           |Extensible and configurable logging library
 *logic*   |[FFSM2](https://github.com/andrew-gresyk/FFSM2/blob/master/include/ffsm2/machine.hpp)                                 (1 C++, MIT)           |Flat FSM
 *logic*   |[HFSM2](https://github.com/andrew-gresyk/HFSM2/blob/master/include/hfsm2/machine.hpp)                                 (1 C++, MIT)           |Hierarchical FSM
+*math*    |[Aint](https://github.com/TealEgg/aint)                                                                             **(1   C, PD)**          |Single-header C99 library for large integers
 *math*    |[Amoeba](https://github.com/starwing/amoeba)                                                                          (1   C, MIT)           |Constraint solver (Cassowary) w/Lua binding
 *math*    |[Cds_spline](https://codeberg.org/cdwfs/cds_spline)                                                                 **(1   C, PD)**          |**Spline utils**
 *math*    |[Ceval-single-header](https://github.com/e-t-sudo/ceval-single-header)                                                (1   C, MIT)           |A single-header library for parsing and evaluation of arithmetic expressions
 *math*    |[Clipper](https://www.angusj.com/delphi/clipper.php)                                                                  (2 C++, BOOST)         |Line & polygon clipping & offsetting
 *math*    |[Delaunay](https://github.com/BrunoLevy/geogram.psm.Delaunay)                                                         (2 C++, BSD3)          |2D and 3D Delaunay triangulation
+*math*    |[Delaunay (Constrained)](https://github.com/raylee9919/cdt)                                                         **(1   C, PD)**          |**2D Constrained Delaunay Triangulation**
 *math*    |[Df](https://github.com/983/df)                                                                                     **(1   C, PD)**          |**Find voronoi region in linear time of size of lattice**
 *math*    |[Dvector](https://github.com/BareRose/dvector)                                                                      **(1   C, PD)**          |**2D/3D vector/quaternion/matrix math library**
 *math*    |[ExprTk](https://www.partow.net/programming/exprtk/index.html)                                                        (1 C++, MIT)           |Runtime mathematical expression parser and evaluation engine.
@@ -303,8 +309,8 @@ Single-header C files with clause-less licenses are highlighted.
 *math*    |[ShaderFastLibs](https://github.com/michaldrobot/ShaderFastLibs)                                                      (1 C++, MIT)           |(also HLSL) Approximate transcendental functions optimized for shaders (esp. GCN)
 *math*    |[Simple_linear_regression](https://github.com/torkeldanielsson/simple_linear_regression)                              (1   C, MIT)           |Simple linear regression
 *math*    |[Simrank.hpp](https://github.com/roukaour/simrank)                                                                    (2 C++, MIT)           |SimRank graph similarity algorithm
-*math*    |[Sobol.h](https://github.com/Marc-B-Reynolds/Stand-alone-junk/)                                                     **(1   C, PD)**          |**Sobol & stratified sampling sequences**
 *math*    |[smath](https://github.com/slendidev/smath)                                                                           (1 C++, APACHE2)       |Linear algebra math library (C++23)
+*math*    |[Sobol.h](https://github.com/Marc-B-Reynolds/Stand-alone-junk/)                                                     **(1   C, PD)**          |**Sobol & stratified sampling sequences**
 *math*    |[Statistics-Tool-Box](https://github.com/gerbenvoshol/Statistics-Tool-Box)                                          **(1   C, PD)**          |**Statistical functions**
 *math*    |[Stb_divide](https://github.com/nothings/stb/blob/master/stb_divide.h)                                              **(1   C, PD)**          |**More useful 32-bit modulus**
 *math*    |[SummedAreaTable](https://github.com/corporateshark/Summed-Area-Table.git)                                            (1 C++, MIT)           |Summed-Area Table generation and sum/avg queries
@@ -346,6 +352,7 @@ Single-header C files with clause-less licenses are highlighted.
 *misc*    |[Stb_include](https://github.com/nothings/stb/blob/master/stb_include.h)                                            **(1   C, PD)**          |**Implement recursive #include support, particularly for GLSL**
 *misc*    |[Stmr](https://github.com/wooorm/stmr.c)                                                                              (2   C, MIT)           |Extract English word stems
 *misc*    |[X.h](https://github.com/Neur1n/x.h)                                                                                  (1   C, MULAN2)        |Cross-platform C/C++ utilities
+"misc"    |[TinyRISCV64](https://github.com/neilstephens/TinyRISCV64.git)                                                        (1 C++, MIT)           |RISC-V RV64IM Virtual Machine
 *nav*     |[M_path_finding.h](https://github.com/anael-seghezzi/Maratis-Tiny-C-library/blob/master/include/m_path_finding.h)     (1   C, ZLIB)          |Floodfill-based path finding
 *nav*     |[Micropather](https://github.com/leethomason/MicroPather)                                                             (2 C++, ZLIB)          |Pathfinding with A\*
 *net*     |[Civetweb](https://github.com/civetweb/civetweb)                                                                      (2   C, MIT)           |HTTP server, fork of Mongoose
@@ -368,6 +375,7 @@ Single-header C files with clause-less licenses are highlighted.
 *net*     |[Yocto](https://github.com/tom-seddon/yhs)                                                                            (2   C, PD)            |Non-production-use HTTP server
 *net*     |[Zed_net](https://github.com/Smilex/zed_net)                                                                        **(1   C, PD)**          |**Cross-platform socket wrapper**
 *net*     |[Znet](https://github.com/starwing/znet)                                                                              (1   C, MIT)           |Cross-platform networking w/ Lua binding
+*nn*      |[Qmtik](https://github.com/shinymonitor/qmtik)                                                                        (1   C, MIT)           |Quantized Model Training and Inference Kit
 *pack*    |[Dmc_unrar](https://github.com/DrMcCoy/dmc_unrar)                                                                     (1   C, GPL2)          |RAR file decompression
 *pack*    |[Fastlz](https://code.google.com/archive/p/fastlz/source/default/source)                                              (2   C, MIT)           |Fast but larger LZ compression
 *pack*    |[Lz4](https://github.com/lz4/lz4)                                                                                     (2   C, BSD)           |Fast but larger LZ compression
@@ -379,6 +387,7 @@ Single-header C files with clause-less licenses are highlighted.
 *pack*    |[Stb_dxt](https://github.com/nothings/stb/blob/master/stb_dxt.h)                                                    **(1   C, PD)**          |**Real-time DXT compressor**
 *parse*   |[Cmp](https://github.com/camgunz/cmp)                                                                                 (2   C, MIT)           |MessagePack parser and serializer
 *parse*   |[Cpp-peglib](https://github.com/yhirose/cpp-peglib)                                                                   (1   C, MIT)           |PEG (Parsing Expression Grammars) library
+*parse*   |[FlexiC](https://github.com/leximayfield/flexic)                                                                      (2   C, ZLIB)          |Google FlexBuffer parser and writer
 *parse*   |[Furi](https://github.com/iboB/furi)                                                                                  (1   C, MIT)           |URL & URI parsing
 *parse*   |[Html-parse.c](https://git.savannah.gnu.org/cgit/wget.git/tree/src/html-parse.c)                                      (2   C, GPL)           |HTML parser (wget)
 *parse*   |[SLRE](https://github.com/aquefir/slre)                                                                               (1   C, GPL2)          |Regular expression matcher
@@ -426,6 +435,7 @@ Single-header C files with clause-less licenses are highlighted.
 *string*  |[Utf8](https://github.com/sheredom/utf8.h)                                                                          **(1   C, PD)**          |**UTF-8 string library**
 *svg*     |[SimpleSVG](https://github.com/adishavit/simple-svg)                                                                  (1 C++, BSD3)          |Easy to use SVG library
 *sys*     |[Doops](https://github.com/eduardsui/doops)                                                                         **(1   C, PD)**          |**Event loop library**
+*sys*     |[Dotenv](https://github.com/Vesteria-Coding/dotenv)                                                                   (1 C++, Apache2)       |Lightweight .env File Loader Library
 *sys*     |[Endianness.h](https://github.com/rofl0r/endianness.h)                                                              **(1   C, PD)**          |**Endianness conversion and detection**
 *sys*     |[JArgsParser](https://github.com/ZhengqiaoWang/JArgsParser)                                                           (1 C++, MIT)           |Arguments parser
 *sys*     |[Openmodal](https://gitlab.com/bztsrc/openmodal)                                                                      (1   C, MIT)           |Native file modals
