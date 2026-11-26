@@ -99,6 +99,7 @@ Single-header C files with clause-less licenses are highlighted.
 
 |tag      | library | description
 |:-------:|:---------|:-----------------
+"misc"    |[TinyRISCV64](https://github.com/neilstephens/TinyRISCV64.git)                                                        (1 C++, MIT)           |RISC-V RV64IM Virtual Machine
 *2d*      |[Blendish](https://hg.sr.ht/~duangle/oui-blendish)                                                                    (1   C, MIT)           |Blender-style widget rendering using NanoVG
 *2d*      |[C-Turtle](https://github.com/walkerje/C-Turtle)                                                                      (1 C++, MIT)           |Port of Python's Turtle to C++
 *2d*      |[Cgl](https://github.com/Jaysmito101/cgl)                                                                             (2   C, MIT)           |C Game Library
@@ -146,8 +147,9 @@ Single-header C files with clause-less licenses are highlighted.
 *audio*   |[Btac1c](https://github.com/cr88192/bgbtech_misc/blob/master/mini/btac1c_mini0.h)                                     (1   C, MIT)           |MS-IMA_ADPCM variant
 *audio*   |[Chibi-xmplay](https://github.com/reduz/chibi-xmplay)                                                                 (2   C, BSD3)          |XM module playback library
 *audio*   |[clownresampler](https://github.com/Clownacy/clownresampler)                                                        **(1   C, BSD0)**        |**Audio resampling**
+*audio*   |[Miniaac](https://buffering.party/software/miniaac/)                                                                **(1   C, BSD0)**        |**AAC-LC decoder with a push-style API**
 *audio*   |[Miniaudio](https://github.com/mackron/miniaudio)                                                                     (2   C, PD)            |Audio playback and capture library
-*audio*   |[Miniflac](https://github.com/jprjr/miniflac)                                                                       **(1   C, BSD0)**        |**FLAC decoder with a push-style API**
+*audio*   |[Miniflac](https://buffering.party/software/miniflac/)                                                              **(1   C, BSD0)**        |**FLAC decoder with a push-style API**
 *audio*   |[Minimp3](https://github.com/lieff/minimp3)                                                                         **(1   C, CC0)**         |**Minimalistic MP3 decoder with sse/neon support**
 *audio*   |[MojoAL](https://github.com/icculus/mojoAL)                                                                           (1   C, ZLIB)          |Full OpenAL 1.1 implementation
 *audio*   |[Nanoalsa](https://gitlab.com/bztsrc/nanoalsa)                                                                        (1   C, MIT)           |Tiny PCM playback under Linux
@@ -155,7 +157,7 @@ Single-header C files with clause-less licenses are highlighted.
 *audio*   |[Pocketmod](https://github.com/rombankzero/pocketmod)                                                                 (1   C, MIT)           |ProTracker MOD file renderer
 *audio*   |[Stb_hexwave](https://github.com/nothings/stb/blob/master/stb_hexwave.h)                                            **(1   C, PD)**          |**Audio waveform synthesizer**
 *audio*   |[Stb_vorbis](https://github.com/nothings/stb/blob/master/stb_vorbis.c)                                              **(1   C, PD)**          |**Decode ogg vorbis files from file/memory to float/16-bit signed output**
-*audio*   |[Tflac](https://github.com/jprjr/tflac)                                                                             **(1   C, BSD0)**        |**Freestanding FLAC encoding library in C89**
+*audio*   |[Tflac](https://buffering.party/software/tflac/)                                                                    **(1   C, BSD0)**        |**Freestanding FLAC encoding library in C89**
 *audio*   |[TinySoundFont](https://github.com/schellingb/TinySoundFont)                                                          (1   C, MIT)           |SoundFont2 loader & synthesizer
 *bench*   |[Picobench](https://github.com/iboB/picobench)                                                                        (1 C++, MIT)           |Microbenchmarking
 *bench*   |[Ubench.h](https://github.com/sheredom/ubench.h)                                                                    **(1   C, PD)**          |**Microbenchmarking**
@@ -207,8 +209,14 @@ Single-header C files with clause-less licenses are highlighted.
 *engine*  |[Kit](https://github.com/rxi/kit)                                                                                   **(1   C, PD)**          |**Tiny library for making small games with big pixels**
 *engine*  |[OlcPixelGameEngine](https://github.com/OneLoneCoder/olcPixelGameEngine)                                              (1 C++, BSD3)          |Game engine
 *engine*  |[Punity](https://github.com/martincohen/Punity)                                                                       (1   C, MIT)           |A tiny game engine in C
+*eval*    |[Ceval-single-header](https://github.com/e-t-sudo/ceval-single-header)                                                (1   C, MIT)           |A single-header library for parsing and evaluation of arithmetic expressions
+*eval*    |[Evalmath](https://github.com/ribbon-otter/evalmath)                                                                  (2 C++, 0MIT)          |C++23 simple math string evaluation with specific error messages
+*eval*    |[ExprTk](https://www.partow.net/programming/exprtk/index.html)                                                        (1 C++, MIT)           |Runtime mathematical expression parser and evaluation engine.
+*eval*    |[Miscsrc's eval.h & eval.cpp](https://github.com/wernsey/miscsrc)                                                     (2   C, UNLICENSE)     |C math string evaluation
+*eval*    |[TinyExpr](https://github.com/codeplea/tinyexpr)                                                                      (2   C, ZLIB)          |Evaluation of math expressions from strings
 *file*    |[ByteArray](https://github.com/dg4l/bytearray)                                                                        (2   C, GPL3)          |Library to read, write and print binary files
 *file*    |[Dirent](https://github.com/tronkko/dirent)                                                                           (1   C, MIT)           |Dirent for Windows: retrieve file & dir info
+*file*    |[fs](https://github.com/mackron/fs)                                                                                 **(2   C, PD/MIT-0)**    |File system and archive abstraction library, supports fs/zip/pak/RAM (Win/Mac/Unix)
 *file*    |[Miniphysfs](https://github.com/edubart/miniphysfs)                                                                   (1   C, ZLIB)          |Single-file port of PhysFS, a fs/zip abstraction
 *file*    |[Tfile](https://github.com/rec/tfile)                                                                                 (1 C++, MIT)           |FILE* wrapper does read-write-append-seek-close (Win/Mac/Unix)
 *file*    |[TinyDir](https://github.com/cxong/tinydir)                                                                           (1   C, BSD)           |Cross-platform directory reading (Win/POSIX/MinGW)
@@ -280,13 +288,11 @@ Single-header C files with clause-less licenses are highlighted.
 *math*    |[Aint](https://github.com/TealEgg/aint)                                                                             **(1   C, PD)**          |Single-header C99 library for large integers
 *math*    |[Amoeba](https://github.com/starwing/amoeba)                                                                          (1   C, MIT)           |Constraint solver (Cassowary) w/Lua binding
 *math*    |[Cds_spline](https://codeberg.org/cdwfs/cds_spline)                                                                 **(1   C, PD)**          |**Spline utils**
-*math*    |[Ceval-single-header](https://github.com/e-t-sudo/ceval-single-header)                                                (1   C, MIT)           |A single-header library for parsing and evaluation of arithmetic expressions
 *math*    |[Clipper](https://www.angusj.com/delphi/clipper.php)                                                                  (2 C++, BOOST)         |Line & polygon clipping & offsetting
-*math*    |[Delaunay](https://github.com/BrunoLevy/geogram.psm.Delaunay)                                                         (2 C++, BSD3)          |2D and 3D Delaunay triangulation
 *math*    |[Delaunay (Constrained)](https://github.com/raylee9919/cdt)                                                         **(1   C, PD)**          |**2D Constrained Delaunay Triangulation**
+*math*    |[Delaunay](https://github.com/BrunoLevy/geogram.psm.Delaunay)                                                         (2 C++, BSD3)          |2D and 3D Delaunay triangulation
 *math*    |[Df](https://github.com/983/df)                                                                                     **(1   C, PD)**          |**Find voronoi region in linear time of size of lattice**
 *math*    |[Dvector](https://github.com/BareRose/dvector)                                                                      **(1   C, PD)**          |**2D/3D vector/quaternion/matrix math library**
-*math*    |[ExprTk](https://www.partow.net/programming/exprtk/index.html)                                                        (1 C++, MIT)           |Runtime mathematical expression parser and evaluation engine.
 *math*    |[Fft](https://github.com/wareya/fft)                                                                                  (1 C++, PD)            |Fast Fourier Transform 
 *math*    |[HMM Toolkit](https://github.com/gerbenvoshol/Hidden-Markov-Model-Toolkit)                                            (1   C, GPL2)          |Discrete and continuous Hidden Markov Models (DHMM, CHMM)
 *math*    |[Jc_voronoi](https://github.com/JCash/voronoi)                                                                        (1   C, MIT)           |Find voronoi regions on float/double data
@@ -314,12 +320,12 @@ Single-header C files with clause-less licenses are highlighted.
 *math*    |[Statistics-Tool-Box](https://github.com/gerbenvoshol/Statistics-Tool-Box)                                          **(1   C, PD)**          |**Statistical functions**
 *math*    |[Stb_divide](https://github.com/nothings/stb/blob/master/stb_divide.h)                                              **(1   C, PD)**          |**More useful 32-bit modulus**
 *math*    |[SummedAreaTable](https://github.com/corporateshark/Summed-Area-Table.git)                                            (1 C++, MIT)           |Summed-Area Table generation and sum/avg queries
-*math*    |[TinyExpr](https://github.com/codeplea/tinyexpr)                                                                      (2   C, ZLIB)          |Evaluation of math expressions from strings
 *math*    |[Tomas Akenine-Moller snippets](https://tinyurl.com/ht79ndj)                                                          (2   C, PD)            |Various 3D intersection calculations, not lib-ified
 *math*    |[Vmath](https://github.com/monolifed/vmath)                                                                         **(1   C, PD)**          |**Vector/matrix library**
 *math*    |[Voxelizer](https://github.com/karimnaaji/voxelizer)                                                                  (1   C, MIT)           |Convert triangle mesh to voxel triangle mesh
 *math*    |[Xatlas](https://github.com/jpcy/xatlas)                                                                              (2 C++, MIT)           |Mesh parameterization
 *mem*     |[Buddy_alloc](https://github.com/spaskalev/buddy_alloc)                                                             **(1   C, BSD0)**        |**Buddy memory allocator**
+*mem*     |[easy_memory](https://github.com/EasyMem/easy_memory)                                                                 (1   C, MIT)           |Platform-agnostic memory management system with LLRB trees and modular sub-allocators
 *mem*     |[Stb_leakcheck](https://github.com/nothings/stb/blob/master/stb_leakcheck.h)                                        **(1   C, PD)**          |**Quick-and-dirty malloc/free leak-checking**
 *mem*     |[Wb_alloc](https://github.com/WilliamBundy/wb_alloc)                                                                **(1   C, PD)**          |**Custom allocators in a single-header**
 *mesh*    |[Cgltf](https://github.com/jkuhlmann/cgltf)                                                                           (1   C, MIT)           |GlTF 2.0 file loader
@@ -352,7 +358,6 @@ Single-header C files with clause-less licenses are highlighted.
 *misc*    |[Stb_include](https://github.com/nothings/stb/blob/master/stb_include.h)                                            **(1   C, PD)**          |**Implement recursive #include support, particularly for GLSL**
 *misc*    |[Stmr](https://github.com/wooorm/stmr.c)                                                                              (2   C, MIT)           |Extract English word stems
 *misc*    |[X.h](https://github.com/Neur1n/x.h)                                                                                  (1   C, MULAN2)        |Cross-platform C/C++ utilities
-"misc"    |[TinyRISCV64](https://github.com/neilstephens/TinyRISCV64.git)                                                        (1 C++, MIT)           |RISC-V RV64IM Virtual Machine
 *nav*     |[M_path_finding.h](https://github.com/anael-seghezzi/Maratis-Tiny-C-library/blob/master/include/m_path_finding.h)     (1   C, ZLIB)          |Floodfill-based path finding
 *nav*     |[Micropather](https://github.com/leethomason/MicroPather)                                                             (2 C++, ZLIB)          |Pathfinding with A\*
 *net*     |[Civetweb](https://github.com/civetweb/civetweb)                                                                      (2   C, MIT)           |HTTP server, fork of Mongoose
@@ -421,6 +426,7 @@ Single-header C files with clause-less licenses are highlighted.
 *serial*  |[Qserial](https://github.com/earonesty/qserial)                                                                       (1 C++, BSD3)          |Schema-driven serialization library
 *serial*  |[Serialization helper](https://gist.github.com/TheServer201/9ae5322cd52f76c7d36af15d3b366762)                       **(1   C, WTFPL2)**      |**Serialization helper**
 *serial*  |[Visit_struct](https://github.com/cbeck88/visit_struct)                                                               (2 C++, BOOST)         |Struct-field reflection
+*string*  |[bbj_string](https://github.com/BradBenJoya/bbj_string)                                                             **(1   C, PD)**          |**Simple string library** 
 *string*  |[Csplit](https://github.com/jwlodek/csplit)                                                                           (1   C, MIT)           |String splitting and processing single-header library
 *string*  |[Dfa](https://bjoern.hoehrmann.de/utf-8/decoder/dfa/)                                                                 (2   C, MIT)           |Fast UTF-8 decoder (need a header file)
 *string*  |[Gb_string.h](https://github.com/gingerBill/gb)                                                                     **(1   C, PD)**          |**Dynamic strings**
@@ -442,8 +448,8 @@ Single-header C files with clause-less licenses are highlighted.
 *sys*     |[Rang](https://github.com/agauniyal/rang)                                                                             (1 C++, PD)            |Cross-platform colored console text
 *sys*     |[Xproc](https://github.com/time-killer-games/xproc)                                                                   (2 C++, MIT)           |Foreign Process Information
 *thread*  |[Bikeshed.h](https://github.com/DanEngelbrecht/bikeshed)                                                              (1   C, MIT)           |Cross-platform lock free fixed memory hierarchical work scheduler
-*thread*  |[Cds_job](https://codeberg.org/cdwfs/cds_job)                                                                           (1 C++, PD)            |Lock-free job queue
-*thread*  |[Cds_sync](https://codeberg.org/cdwfs/cds_sync)                                                                       **(1   C, PD)**          |**Collection of synchronization primitives**
+*thread*  |[Cds_job](https://codeberg.org/cdwfs/cds_job)                                                                         (1 C++, PD)            |Lock-free job queue
+*thread*  |[Cds_sync](https://codeberg.org/cdwfs/cds_sync)                                                                     **(1   C, PD)**          |**Collection of synchronization primitives**
 *thread*  |[TinyCThread](https://tinycthread.github.io/)                                                                         (2   C, ZLIB)          |Cross-platform implementation of the C11 Threads API
 *thread*  |[TinyThread++](https://tinythreadpp.bitsnbites.eu/)                                                                   (2 C++, ZLIB)          |Cross-platform implementation of the C++11 Threads API
 *ui*      |[Clay](https://github.com/nicbarker/clay)                                                                             (1   C, ZLIB)          |High performance 2D UI layout library
@@ -494,7 +500,6 @@ Entries in this appendix either do not offer a single-header file directly, or t
 |tag      | library | description
 |:-------:|:---------|:-----------------
 *db*      |[Sqlite](https://www.sqlite.org/amalgamation.html)                           (2   C, PD)     |Self-contained, SQL database engine.
-*engine*  |[FWK1](https://github.com/r-lyeh/v1/blob/master/2024/2024.10/engine/joint.h) **(1   C, PD)** |**3D game framework in C**
 *file*    |[DTW](https://github.com/OUIsolutions/DoTheWorld)                            (1   C, MIT)    |File and folder utilities
 *net*     |[CWebStudio](https://github.com/OUIsolutions/CWebStudio)                     (1   C, MIT)    |WebServer with embedded JSON/HTML utilities
 *pack*    |[Zstd](https://github.com/facebook/zstd/tree/dev/build/single_file_libs)     (?   C, BSD3)   |Fast real-time compression algorithm
